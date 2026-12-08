@@ -7,3 +7,15 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Правила проекта
+
+- Перед изменениями изучай реальные файлы и локальную документацию установленной версии Next.js в `node_modules/next/dist/docs/`.
+- Сохраняй пользовательские изменения и существующие файлы; не удаляй их без необходимости.
+- Не выполняй `git reset --hard`, force push и другие опасные Git-команды. Не публикуй секреты.
+- Не добавляй зависимости без конкретного обоснования; не используй `any` без объективной причины.
+- Предпочитай Server Components; Client Components оставляй только для нужного браузерного состояния и событий.
+- Поддерживай RU и KK одновременно: не добавляй страницу или контент только на одной локали.
+- Не создавай нефункциональные кнопки и не показывай фиктивную успешную отправку формы.
+- Не выдумывай факты, цены, отзывы, контакты, результаты работ или другие сведения о компании.
+- После существенных изменений запускай подходящие существующие проверки; в отчёте указывай только фактически запущенные команды.

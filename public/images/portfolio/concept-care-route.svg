@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#111619"/>
+  <path d="M88 148h1024" stroke="#3a4449" stroke-width="2"/>
+  <path d="M90 148h268" stroke="#c6f36b" stroke-width="5"/>
+  <text x="90" y="106" fill="#c6f36b" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">CARE / ROUTE</text>
+  <g stroke="#526066" stroke-width="2">
+    <path d="M220 390h193m50 0h193m50 0h193"/>
+    <path d="M317 462v147m290-147v147m290-147v147"/>
+    <path d="M317 660h580" stroke-dasharray="7 9"/>
+  </g>
+  <g>
+    <circle cx="220" cy="390" r="84" fill="#20292d" stroke="#c6f36b" stroke-width="4"/>
+    <circle cx="510" cy="390" r="84" fill="#20292d" stroke="#637177" stroke-width="4"/>
+    <circle cx="800" cy="390" r="84" fill="#20292d" stroke="#637177" stroke-width="4"/>
+    <circle cx="990" cy="390" r="84" fill="#20292d" stroke="#c6f36b" stroke-width="4"/>
+  </g>
+  <g fill="#c6f36b" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">
+    <text x="220" y="405" font-size="35">01</text>
+    <text x="510" y="405" font-size="35">02</text>
+    <text x="800" y="405" font-size="35">03</text>
+    <text x="990" y="405" font-size="35">04</text>
+  </g>
+  <g fill="#f1f3f2" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <text x="220" y="540">A</text><text x="510" y="540">B</text><text x="800" y="540">C</text><text x="990" y="540">D</text>
+  </g>
+  <path d="M92 730h1016" stroke="#3a4449" stroke-width="2"/>
+  <path d="M92 782h446" stroke="#66747a" stroke-width="4" stroke-linecap="round"/>
+  <path d="m1025 726 30 0 0 30" stroke="#c6f36b" stroke-width="4"/>
+</svg>

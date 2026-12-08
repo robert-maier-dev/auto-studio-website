@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#101418"/>
+  <circle cx="970" cy="186" r="230" fill="#1d2529"/>
+  <path d="M0 660c189-132 342-194 548-145 199 47 361 27 652-126v511H0V660Z" fill="#20282d"/>
+  <path d="M80 689c201-119 358-168 545-123 197 48 342 25 495-58" stroke="#5c686d" stroke-width="104" stroke-linecap="round"/>
+  <path d="M80 638c201-119 358-168 545-123 197 48 342 25 495-58" stroke="#a5b0b3" stroke-width="8" stroke-linecap="round"/>
+  <path d="M80 616c201-119 358-168 545-123 197 48 342 25 495-58" stroke="#c6f36b" stroke-width="5" stroke-linecap="round"/>
+  <path d="m781 216 51 60-51 60-51-60 51-60Z" stroke="#c6f36b" stroke-width="4"/>
+  <path d="m922 323 33 39-33 39-33-39 33-39Z" stroke="#88959a" stroke-width="3"/>
+  <path d="m1040 430 21 25-21 25-21-25 21-25Z" fill="#c6f36b"/>
+  <path d="M170 186h318M170 226h185" stroke="#3c474c" stroke-width="3"/>
+  <path d="M695 274h-120v247" stroke="#c6f36b" stroke-width="2" stroke-dasharray="6 9"/>
+  <path d="M920 362h-80v135" stroke="#899398" stroke-width="2" stroke-dasharray="6 9"/>
+  <circle cx="106" cy="107" r="8" fill="#c6f36b"/><circle cx="134" cy="107" r="8" fill="#485359"/><circle cx="162" cy="107" r="8" fill="#485359"/>
+  <text x="102" y="805" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">01</text>
+  <text x="504" y="805" fill="#c6f36b" font-family="Arial,sans-serif" font-size="20" font-weight="700">02</text>
+  <text x="856" y="805" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">03</text>
+  <path d="M102 760h996" stroke="#414c51" stroke-width="2"/>
+</svg>
