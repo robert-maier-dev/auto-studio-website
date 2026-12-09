@@ -217,3 +217,7 @@ Auto Studio Website завершён как демонстрационный п�
 ### Необязательная публичная публикация
 
 Публичный деплой, домен, коммерческие сведения, CRM, оплата и backend не требуются для завершённого GitHub-портфолио. Только если владелец отдельно решит опубликовать демонстрацию, следует настроить домен, проверить хостинг и его логи, пересмотреть Privacy и выполнить проверку production-окружения. Индексация остаётся выключенной, пока её отдельно не включат осознанно.
+
+## CI follow-up (2026-12-09)
+
+The first GitHub Actions run after commit 6658e9626b19e6e811bef686c8eb6105f65afb02 failed during TypeScript checking because the clean runner had no generated Next.js route types; localized pages and layouts referenced the generated global PageProps and LayoutProps types. The CI workflow now runs `npx next typegen` after lint and before `npx tsc --noEmit`, followed by the production build. This matches the Next.js 16.4.6 CLI guidance. A new GitHub Actions run after this workflow correction has not yet been confirmed.

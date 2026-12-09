@@ -45,3 +45,7 @@ Calculator amounts are illustrative, not commercial prices. Portfolio projects a
 ## Main-workspace dependency check on 2026-12-08
 
 The npm registry setting points to `https://registry.npmjs.org/`, but the TCP check to port 443 failed and `npm ping` did not complete. A main-workspace `npm ci` attempt ended with `EACCES` while requesting ESLint from the registry. The installed main-workspace ESLint remains 9.39.5 while the manifest and lockfile specify 10.16.0. No fresh lint, TypeScript, build, or audit result is claimed for the main workspace in this check. The successful results above belong to the earlier isolated-copy run.
+
+## GitHub Actions CI correction (2026-12-09)
+
+The first workflow run after the initial push failed at TypeScript checking because the clean runner did not have generated Next.js route types, producing missing global PageProps and LayoutProps errors in localized pages and layouts. The workflow now runs `npx next typegen` before `npx tsc --noEmit`, then runs `npm run build`. This follows the installed Next.js 16.4.6 CLI documentation. A new GitHub Actions run for the corrected workflow has not yet been confirmed.
